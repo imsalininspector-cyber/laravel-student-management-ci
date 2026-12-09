@@ -25,9 +25,9 @@ jobs:
           extensions: mbstring, dom, fileinfo, pdo_sqlite, sqlite3
           tools: composer:v2
           coverage: none
-
-      # - name: Install dependencies
-      #   run: composer install --no-interaction --prefer-dist
+      
+      - name: Install dependencies
+        run: composer install --no-interaction --prefer-dist
 
       # - name: Prepare environment and database
       #   run: |
